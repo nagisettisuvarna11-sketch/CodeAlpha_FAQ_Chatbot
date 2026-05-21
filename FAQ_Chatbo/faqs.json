@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What is Python?",
+    "answer": "Python is a popular programming language used for AI, web development, and automation."
+  },
+  {
+    "question": "Tell me about Python",
+    "answer": "Python is a popular programming language used for AI, web development, and automation."
+  },
+  {
+    "question": "Explain Python programming",
+    "answer": "Python is a popular programming language used for AI, web development, and automation."
+  },
+  {
+    "question": "What is Artificial Intelligence?",
+    "answer": "Artificial Intelligence is the simulation of human intelligence in machines."
+  },
+  {
+    "question": "What is AI?",
+    "answer": "Artificial Intelligence is the simulation of human intelligence in machines."
+  },
+  {
+    "question": "Explain AI",
+    "answer": "Artificial Intelligence is the simulation of human intelligence in machines."
+  },
+  {
+    "question": "What is Machine Learning?",
+    "answer": "Machine Learning is a branch of AI that enables systems to learn from data."
+  },
+  {
+    "question": "Explain machine learning",
+    "answer": "Machine Learning is a branch of AI that enables systems to learn from data."
+  },
+  {
+    "question": "Who is Virat Kohli?",
+    "answer": "Virat Kohli is a famous Indian cricketer and former captain of the Indian cricket team."
+  },
+  {
+    "question": "Tell me about Virat Kohli",
+    "answer": "Virat Kohli is a famous Indian cricketer and former captain of the Indian cricket team."
+  },
+  {
+    "question": "Who is Mahesh Babu?",
+    "answer": "Mahesh Babu is a popular Telugu film actor."
+  },
+  {
+    "question": "Tell me about Mahesh Babu",
+    "answer": "Mahesh Babu is a popular Telugu film actor."
+  },
+  {
+    "question": "What is online shopping?",
+    "answer": "Online shopping is the process of purchasing products through websites or mobile apps."
+  },
+  {
+    "question": "Explain online shopping",
+    "answer": "Online shopping is the process of purchasing products through websites or mobile apps."
+  },
+  {
+    "question": "What is NLP?",
+    "answer": "NLP stands for Natural Language Processing, which helps computers understand human language."
+  },
+  {
+    "question": "What is ChatGPT?",
+    "answer": "ChatGPT is an AI chatbot developed by OpenAI."
+  },
+  {
+    "question": "Who is APJ Abdul Kalam?",
+    "answer": "APJ Abdul Kalam was a former President of India and a renowned scientist."
+  },
+  {
+    "question": "What is the capital of India?",
+    "answer": "New Delhi is the capital of India."
+  },
+  {
+    "question": "What is data science?",
+    "answer": "Data science is the field of analyzing data using statistics, programming, and machine learning."
+  },
+  {
+    "question": "What is cloud computing?",
+    "answer": "Cloud computing means storing and accessing data over the internet instead of local computers."
+  }
+]
